@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Raleway", sans-serif;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/*Header início*/
+.topo-header img {
+    display: block;
+    margin-inline: auto;
+    padding: 10px 0px;
+    width: 500px;
+}
+
+.topo-header nav {
+    border-top: solid 2px black;
+    border-bottom: solid 2px black;
+}
+.menu-header {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    text-decoration: none;
+    padding: 4px 0px;
+    font-weight: 400;
+}
+
+.menu-header a {
+    text-decoration: none;
+    color: black;
+}
+
+#introduçao {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    text-align: center;
+    margin-bottom: 4px;
+}
+#introduçao h1 {
+    padding-bottom: 16px;
+    font-size: 2.3em;
+    
+}
+
+#introduçao p {
+    padding-bottom: 9px;
+    max-width: 900px;
+    margin-inline: auto;
+}
+/*Header fim*/
+
+/*Inicio do conteúdo principal*/
+
+.conteudo-principal {
+    margin-top: 35px;
+}
+
+.topo-conteudo figure{
+    margin-bottom: 18px;
+}
+
+.topo-conteudo h3 {
+    margin-bottom: 3px;
+}
+/*Fim do conteúdo principal*/
+
+/*Início conteúdo secundário*/
+
+.divisao-aside {
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    gap: 40px;
+}
+
+.secundario {
+    border-left: solid 1px black;
+    padding-left: 10px;
+    position: sticky;
+    height: 88vh;
+    top: 20px;
+    padding: 20px;
+
+}
+
+.secundario h3 {
+    margin-top: 25px;
+
+}
+.menu-secundario {
+    list-style: none;
+}
+.menu-secundario li {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+/*Início conteúdo secundário*/
+
+/*Início do Footer*/
+.footer {
+    text-align: center;
+    padding: 50px 0 20px 0;
+}
+/*Fim do Footer*/
+
+/*Breakpoint*/
+
+@media ( max-width: 768px ) {
+    .divisao-aside {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .secundario {
+        border: none;
+        height: auto;
+    }
+    .secundario nav {
+        display: flex;
+        justify-content: space-around;
+    }
+}
